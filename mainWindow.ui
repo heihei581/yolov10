@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1024</width>
+    <height>713</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Yolov10目标检测 - 界面</string>
+  </property>
+  <layout class="QHBoxLayout" name="horizontalLayout" stretch="3,4">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout_left">
+     <item>
+      <widget class="QGroupBox" name="groupBox_settings">
+       <property name="title">
+        <string>设置</string>
+       </property>
+       <layout class="QHBoxLayout" name="hLayout_settings" stretch="0,3,0,0,0">
+        <item>
+         <widget class="QLabel" name="label_selectModel">
+          <property name="text">
+           <string>选择模型</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QComboBox" name="comboBox_model"/>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_confidence">
+          <property name="text">
+           <string>置信度</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QSlider" name="slider_confidence">
+          <property name="minimum">
+           <number>0</number>
+          </property>
+          <property name="maximum">
+           <number>100</number>
+          </property>
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_conf_value">
+          <property name="text">
+           <string>0.20</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="groupBox_font">
+       <property name="title">
+        <string>字体大小设置</string>
+       </property>
+       <layout class="QHBoxLayout" name="horizontalLayout_2" stretch="0,0">
+        <item>
+         <widget class="QDial" name="dial_fontSample">
+          <property name="minimum">
+           <number>0</number>
+          </property>
+          <property name="maximum">
+           <number>100</number>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_font_value">
+          <property name="text">
+           <string>字体大小: 2</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="groupBox_image">
+       <property name="title">
+        <string>检测图片</string>
+       </property>
+       <layout class="QVBoxLayout" name="vLayout_image">
+        <item>
+         <widget class="QPushButton" name="btn_chooseImage">
+          <property name="text">
+           <string>选择图片</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_detectImage">
+          <property name="text">
+           <string>检测图片</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="groupBox_video">
+       <property name="title">
+        <string>检测视频</string>
+       </property>
+       <layout class="QVBoxLayout" name="vLayout_video">
+        <item>
+         <widget class="QPushButton" name="btn_chooseVideo">
+          <property name="text">
+           <string>选择视频</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_detectVideo">
+          <property name="text">
+           <string>检测视频</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_stopVideo">
+          <property name="text">
+           <string>停止视频</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QGroupBox" name="groupBox_camera">
+       <property name="title">
+        <string>检测摄像头</string>
+       </property>
+       <layout class="QVBoxLayout" name="vLayout_camera">
+        <item>
+         <widget class="QPushButton" name="btn_cameraStart">
+          <property name="text">
+           <string>开启摄像头检测</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_cameraStop">
+          <property name="text">
+           <string>摄像头停止检测</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_display">
+     <property name="minimumSize">
+      <size>
+       <width>480</width>
+       <height>480</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string>font: 20pt &quot;Microsoft YaHei&quot;; color: red;</string>
+     </property>
+     <property name="text">
+      <string>此处为一个QLabel</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
